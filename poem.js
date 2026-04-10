@@ -47,7 +47,7 @@ const poem = `
     The professor says, "Just debug more,"
     But we've been stuck since half past four.
     So we just pray and cross our fingers,
-    while the error message lingers. 
+    while the error message lingers.
 
 `;
 
